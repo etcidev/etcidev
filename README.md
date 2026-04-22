@@ -38,8 +38,12 @@
 
 ### 🧠 Architecture
 
+<div align="center">
+  
 ![MVVM](https://img.shields.io/badge/MVVM-F5F5F5?style=for-the-badge&logoColor=black)
 ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-F5F5F5?style=for-the-badge&logoColor=black)
+
+</div>
 
 ---
 
